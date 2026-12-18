@@ -1,0 +1,1 @@
+booking_id,customer_id,customer_name,driver_id,pickup_location,destination,journey_date,journey_time,duration_minutes,status
